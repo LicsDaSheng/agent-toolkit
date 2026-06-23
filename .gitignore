@@ -1,0 +1,20 @@
+# 真实配置(含密钥)——只提交 *.example.json 模板
+*.local.json
+*.local.yaml
+*.local.yml
+.env
+.env.*
+!.env.example
+
+# 密钥 / 凭据
+*secret*
+*credentials*
+*.key
+*.pem
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

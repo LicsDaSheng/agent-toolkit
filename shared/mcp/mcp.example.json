@@ -1,0 +1,19 @@
+{
+  "_comment": "MCP 配置模板。复制为 mcp.local.json 后填入真实值再使用,local 文件不会被提交。",
+  "mcpServers": {
+    "example-stdio-server": {
+      "command": "npx",
+      "args": ["-y", "@scope/some-mcp-server"],
+      "env": {
+        "API_KEY": "<YOUR_API_KEY>"
+      }
+    },
+    "example-http-server": {
+      "type": "http",
+      "url": "https://mcp.example.com/sse",
+      "headers": {
+        "Authorization": "Bearer <YOUR_TOKEN>"
+      }
+    }
+  }
+}
